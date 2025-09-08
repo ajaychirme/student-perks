@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+
+@keyframes pulse-slow {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(224, 0, 153, 0.7);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px 5px rgba(224, 0, 153, 0.3);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 2.5s infinite;
+}
+
+
+:root {
+  --brand-primary: #4f46e5;
+  --brand-accent: #f43f5e;
+}
+
+body { font-family: Inter, ui-sans-serif, system-ui; }
+
+.card-rounded { border-radius: 1rem; }
+
+.text-main {
+  color: #e00099 !important;
+}

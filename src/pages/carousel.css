@@ -1,0 +1,48 @@
+/* Swiper navigation arrows */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #e00099 !important; /* Pink arrows */
+  background: white;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  font-size: 18px !important;
+  font-weight: bold;
+}
+
+/* Move arrows OUTSIDE carousel */
+.swiper-button-next {
+  right: -55px;
+}
+.swiper-button-prev {
+  left: -55px;
+}
+
+/* Swiper pagination bullets */
+.swiper-pagination {
+  position: relative !important;
+  margin-top: 16px; /* space below carousel */
+  text-align: center;
+}
+
+.swiper-pagination-bullet {
+  background: #e00099 !important; /* Pink dots */
+  opacity: 0.4;
+  margin: 0 6px !important;
+  width: 10px;
+  height: 10px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+  transform: scale(1.3);
+}
