@@ -8,7 +8,7 @@ import "./carousel.css"; // 👈 custom styles
 
 const offers = Array.from({ length: 12 }).map((_, i) => ({
   id: i + 1,
-  image: `/src/public/offer${i + 1}.jpeg`,
+  image: `/images/offer${i + 1}.jpeg`,
   title: `Special Offer ${i + 1}`,
   description: "Exclusive discount available for members.",
   cta: "GET OFFER",

@@ -1,10 +1,10 @@
 import React from "react";
 
 const featured = [
-  { id: 1, title: "Nike Student Discount", img: "/src/public/fOffer1.jpeg" },
-  { id: 2, title: "Spotify Premium Free Trial", img: "/src/public/fOffer2.jpeg" },
-  { id: 3, title: "Amazon Prime Student", img: "/src/public/fOffer3.jpeg" },
-  { id: 4, title: "Samsung Galaxy Deal", img: "/src/public/fOffer4.jpeg" },
+  { id: 1, title: "Nike Student Discount", img: "/images/fOffer1.jpeg" },
+  { id: 2, title: "Spotify Premium Free Trial", img: "/images/fOffer2.jpeg" },
+  { id: 3, title: "Amazon Prime Student", img: "/images/fOffer3.jpeg" },
+  { id: 4, title: "Samsung Galaxy Deal", img: "/images/fOffer4.jpeg" },
 ];
 
 const FeaturedOffers = () => {
